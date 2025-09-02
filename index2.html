@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Descargas de Trípticos - Restaurante Italiano</title>
+  <style>
+    /* ===== Colores y Fuentes ===== */
+    :root {
+      --verde-oscuro: #1b4332;
+      --verde-claro: #2d6a4f;
+      --blanco: #f8f9fa;
+      --negro: #000000;
+      --rojo-italiano: #b02a30;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: var(--blanco);
+      color: var(--negro);
+    }
+
+    header {
+      background-color: var(--verde-oscuro);
+      color: white;
+      padding: 30px;
+      text-align: center;
+      border-bottom: 5px solid var(--rojo-italiano);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    main {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    main h2 {
+      font-size: 2em;
+      color: var(--verde-claro);
+      margin-bottom: 10px;
+    }
+
+    main p {
+      font-size: 1.1em;
+      color: #444;
+      margin-bottom: 30px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    li {
+      margin: 20px 0;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      background-color: var(--verde-claro);
+      padding: 12px 24px;
+      border-radius: 30px;
+      display: inline-block;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    a:hover {
+      background-color: var(--rojo-italiano);
+    }
+
+    footer {
+      background-color: var(--verde-oscuro);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ristorante Bella Vita</h1>
+  </header>
+
+  <main>
+    <h2>Descarga de Trípticos</h2>
+    <p>Haz clic en los botones para descargar nuestros trípticos en PDF:</p>
+    <ul>
+      <li><a href="poster1.pdf" download>Descargar Tríptico 1</a></li>
+      <li><a href="poster2.pdf" download>Descargar Tríptico 2</a></li>
+      <li><a href="poster3.pdf" download>Descargar Tríptico 3</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ristorante Bella Vita. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
